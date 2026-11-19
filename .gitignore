@@ -1,0 +1,29 @@
+
+# JetBrains IDE
+.idea/
+*.iml
+
+# Arduino / C++ build files
+build/
+build-*/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
