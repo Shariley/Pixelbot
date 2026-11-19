@@ -7,6 +7,7 @@
 *An individual university project combining embedded programming, electronics, IoT and visual interaction design.*
 
 <img src="assets/pixelbot-front.jpeg" alt="Front view of the finished Pixelbot desktop robot" width="650">
+
 *As I wasn't in my home country while doing this project, my options and abilities for the quality of the look of Pixelbot was limited. Pls show mercy T-T*
 
 </div>
